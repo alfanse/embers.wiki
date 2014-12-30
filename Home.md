@@ -1,9 +1,10 @@
 Welcome to the embers wiki!
 Embers aims to be a small embeddable servlet that runs configurable sql queries against a jdbc datasource.
+It will require some persistent storage of its own: database tables, logging files.
 
-Phase: Design
+**Phase: Design**
 
-Functions:
+Functions# 
 Setting up queries
 * Where to store them
 
