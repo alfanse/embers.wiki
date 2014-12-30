@@ -4,7 +4,7 @@ It will require some persistent storage of its own: database tables, logging fil
 
 **Phase: Design**
 
-Functions# 
+# Functions 
 Setting up queries
 * Where to store them
 
