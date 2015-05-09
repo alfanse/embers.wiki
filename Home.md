@@ -5,16 +5,16 @@ It requires some persistent storage of its own: 2 database tables -
 1 to store the queries
 1 to record performance.
 
-Why? 
+### Why? 
 Ability to dynamically add/update reports on an sql database
 Audited, performance monitored, cached queries.
 
-** Developed **
-* Add queries (POST)
-* Update queries (POST)
-* Run queries (GET)
-** Record performance of run queries.
-** Display the results as CSV
+### Developed
+Add queries (POST)
+Update queries (POST)
+Run queries (GET)
+* Record performance of run queries.
+* Display the results as CSV
 
 Configuring database access
 * Datasource
@@ -25,7 +25,7 @@ Default queries
 Auditing
 * track performance of queries
 
-** TODO **
+### TODO
 Accessing the api
 * Allow Input Parameters for filtering
 
