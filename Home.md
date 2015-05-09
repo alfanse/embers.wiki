@@ -10,9 +10,11 @@ Ability to dynamically add/update reports on an sql database
 Audited, performance monitored, cached queries.
 
 ### Developed
-Add queries (POST)
-Update queries (POST)
-Run queries (GET)
+**Add query** (POST)
+
+**Update query** (POST)
+
+**Run query** (GET)
 * Record performance of run queries.
 * Display the results as CSV
 
