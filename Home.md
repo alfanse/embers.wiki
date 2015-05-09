@@ -1,13 +1,9 @@
 Welcome to the embers wiki!
 
-Embers aims to be a small embeddable java.ws.rs servlet that runs pre-configured sql queries against a jdbc datasource.
-It requires some persistent storage of its own: 2 database tables - 
-1 to store the queries
-1 to record performance.
+Embers aims to be a small embeddable javax.ws.rs servlet that runs pre-configured sql queries against a jdbc datasource.
 
 ### Why? 
-Ability to dynamically add/update reports on an sql database
-Audited, performance monitored, cached queries.
+I have been in situations where stakeholders wanted a variety of reports run against the production database on a repeatable basis. Rather than do this by hand, this aims to quickly allow queries to be developed and deployed outside of the release cycle, and run by the stakeholder directly.
 
 ### Developed
 **Add query** (POST)
@@ -19,13 +15,18 @@ Audited, performance monitored, cached queries.
 * Display the results as CSV
 
 Configuring database access
-* Datasource
+* jdbc Datasource - currently this needs to be the same datasource with the queries tables, and the tables to be reported on.
 
 Default queries
 * Show all queries
 
+### Notes
+It requires some persistent storage of its own:
+1 table to store the queries
+1 table to record performance.
+
 ### TODO
-Accessing the api
+Querying
 * Allow Input Parameters for filtering
 
 Displaying the results
