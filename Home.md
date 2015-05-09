@@ -22,8 +22,8 @@ Default queries
 
 ### Notes
 It requires some persistent storage of its own:
-1 table to store the queries
-1 table to record performance.
+* 1 table to store the queries
+* 1 table to record performance.
 
 ### TODO
 Querying
