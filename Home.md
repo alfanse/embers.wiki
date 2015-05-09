@@ -15,7 +15,7 @@ Audited, performance monitored, cached queries.
 **Update query** (POST)
 
 **Run query** (GET)
-* Record performance of run queries.
+* Record performance of query
 * Display the results as CSV
 
 Configuring database access
@@ -23,9 +23,6 @@ Configuring database access
 
 Default queries
 * Show all queries
-
-Auditing
-* track performance of queries
 
 ### TODO
 Accessing the api
